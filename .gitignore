@@ -1,0 +1,47 @@
+# Environment files & secrets (keep templates committed)
+.env
+.env.*
+!.env.example
+
+# SSL / TLS certificates & private keys (Aiven Kafka mTLS)
+certs/
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.jks
+*.keystore
+*.truststore
+application-local.properties
+application-secret*.properties
+
+# Java / Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Node / Vite / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDEs & OS
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/*
+!.vscode/extensions.json
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
